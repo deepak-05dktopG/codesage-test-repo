@@ -1,1 +1,1 @@
-updated by codesage-ai agent
+MOCK CHANGE: no real edit generated (provider=mock).
