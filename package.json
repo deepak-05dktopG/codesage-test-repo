@@ -1,0 +1,10 @@
+{
+  "name": "codesage-test-repo",
+  "version": "1.0.0",
+  "description": "Application that can be started with npm run dev",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node src/App.jsx"
+  },
+  "dependencies": {}
+}
