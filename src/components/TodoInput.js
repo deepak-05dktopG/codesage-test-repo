@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useTodos } from '../hooks/useTodos';
 
-const TodoInput = () => {
+const TodoInputTaker = () => {
   const [text, setText] = useState('');
   const { addTodo } = useTodos();
 
@@ -30,4 +30,4 @@ const TodoInput = () => {
   );
 };
 
-export default TodoInput;
+export default TodoInputTaker;
