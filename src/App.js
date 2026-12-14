@@ -1,7 +1,6 @@
 import React, { useCallback, useReducer, useContext, useMemo } from 'react';
 import TodoList from './components/TodoList';
-import TodoInput from './components/TodoInput';
-import './styles.css';
+import TodoInputTaker from './components/TodoInput';
 
 // Context definition
 const TodoContext = React.createContext();
@@ -18,6 +17,8 @@ function todoReducer(state, action) {
         todo.id === action.payload ? { ...todo, completed: !todo.completed } : todo
       );
     default:
+      return state;
+
       return state;
   }
 }
